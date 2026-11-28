@@ -5,3 +5,6 @@ namespace = "blob"
 
 license = "MIT"
 description = "Blob storage abstraction for Zell"
+
+[dependencies]
+s3 = { git = "github.com/zell-lang/s3", branch = "main" }
