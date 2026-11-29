@@ -2,7 +2,6 @@
 namespace blob.s3test
 
 import io
-import cloud
 
 async func run() void! {
     var srv = net.http.test.NewServer(fakeS3{st: new store{objects: map[string]string{}, types: map[string]string{}}})?
