@@ -1,10 +1,10 @@
 [package]
 name = "blob"
-version = "0.0.1"
+version = "1.0.0"
 namespace = "blob"
 
 license = "MIT"
 description = "Blob storage abstraction for Zell"
 
 [dependencies]
-s3 = { git = "github.com/zell-lang/s3", branch = "main" }
+s3 = { git = "github.com/zell-lang/s3", version = "^1.0" }
